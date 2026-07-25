@@ -13,3 +13,4 @@ public class RegistryHandler {
         ITEMS.register(FMLJavaModLoadingContext.get().getModEventBus());
     }
 }
+public static final RegistryObject<Item> Ruby = ITEMS.register("ruby", ItemBase::new);
